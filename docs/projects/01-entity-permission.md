@@ -88,4 +88,3 @@ Project 不再是数据的所有者，而是一次授权的作用域。
 ## 相关
 
 - [如何拆解一个系统](../methodology/01-break-down)
-- [待验证问题清单](../library/questions)

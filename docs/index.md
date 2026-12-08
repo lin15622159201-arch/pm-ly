@@ -19,10 +19,6 @@
     <h3>项目集</h3>
     <p>真实项目里的推演记录：结构冲突、模型取舍、被否掉的方案与验证标准。</p>
   </a>
-  <a href="/library/" class="card">
-    <h3>资料库</h3>
-    <p>视觉规范、待验证问题与速查清单。按关键词回来查，不需要线性阅读。</p>
-  </a>
 </div>
 
 ## 核心工作流
@@ -64,7 +60,7 @@
 
 <ul class="index-list">
   <li><strong>新增一篇笔记</strong>：在对应栏目目录下建一个 <code>.md</code> 文件，再到 <code>config.mjs</code> 的 sidebar 里挂上链接。</li>
-  <li><strong>先写草稿</strong>：没想透的内容丢进 <a href="/library/questions">待验证问题</a>，不要为了“完整”而硬凑结论。</li>
+  <li><strong>先写草稿</strong>：没想透的内容先记在本地，不要为了“完整”而硬凑结论。</li>
   <li><strong>定期回看</strong>：每篇笔记都应该能被未来的自己反驳。不能反驳的，通常只是记录，不是思考。</li>
   <li><strong>一个主题一篇</strong>：宁可短，也不要把三个问题塞进一篇里。</li>
 </ul>
