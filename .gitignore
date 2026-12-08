@@ -2,6 +2,7 @@ node_modules
 dist
 docs/.vitepress/cache
 docs/.vitepress/dist
+/.obsidian/
 docs/.obsidian/workspace.json
 docs/.obsidian/workspace-mobile.json
 docs/.obsidian/cache
