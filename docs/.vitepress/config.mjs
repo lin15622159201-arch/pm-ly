@@ -13,8 +13,8 @@ export default defineConfig({
   lastUpdated: true,
   // 产物放到笔记库之外，避免 Obsidian 把 dist 和缓存一起索引
   outDir: '../dist',
-  // 资料库仅内部使用（Obsidian 写作、AI 检索），不进入公开站点
-  srcExclude: ['library/**'],
+  // internal/ 仅内部使用（Obsidian 写作、AI 检索），不进入公开站点
+  srcExclude: ['internal/**'],
 
   vite: {
     build: {
@@ -34,7 +34,8 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '方法论', link: '/methodology/' },
-      { text: '项目集', link: '/projects/' }
+      { text: '项目集', link: '/projects/' },
+      { text: '资料库', link: '/library/' }
     ],
 
     sidebar: {
@@ -96,6 +97,14 @@ export default defineConfig({
             { text: '从项目隔离到实体级权限', link: '/projects/01-entity-permission' },
             { text: '案例拆解方法', link: '/projects/cases' },
             { text: '案例模板：一个系统问题的展开', link: '/projects/02-case-template' }
+          ]
+        }
+      ],
+      '/library/': [
+        {
+          text: '资料库',
+          items: [
+            { text: '概览', link: '/library/' }
           ]
         }
       ]
