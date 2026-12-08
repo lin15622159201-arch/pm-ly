@@ -1,6 +1,6 @@
 # PM林盐 · 系统设计笔记
 
-基于 VitePress 的个人笔记站。内容在 `docs/`，构建产物在 `dist/`（在笔记库之外，避免 Obsidian 索引）。
+项目位置：`D:\PM_LY`。基于 VitePress 的个人笔记站，内容在 `docs/`（也是 Obsidian 库目录），构建产物在 `dist/`（在笔记库之外，避免 Obsidian 索引）。
 
 ## 目录
 
@@ -17,8 +17,9 @@ docs/
 ## 本地写作
 
 ```bash
+cd D:\PM_LY
 npm install        # 首次
-npm run dev        # 预览，改文件自动刷新
+npm run dev        # 预览，改文件自动刷新（http://127.0.0.1:5173/）
 npm run build      # 构建静态文件
 npm run preview    # 预览构建结果
 ```
@@ -32,17 +33,19 @@ npm run preview    # 预览构建结果
 首次上线只需做一次：
 
 ```bash
-cd system-design-notes
+cd D:\PM_LY
 git add .
 git commit -m "init: docs site"
 git branch -M main
-git remote add origin https://github.com/<你的账号>/system-design-notes.git
+git remote add origin https://github.com/<你的账号>/<仓库名>.git
 git push -u origin main
 ```
 
 然后到仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
 
-站点地址：`https://<你的账号>.github.io/system-design-notes/`
+站点地址：`https://<你的账号>.github.io/<仓库名>/`
+
+仓库名不用和目录名一致，`base` 由工作流按仓库名自动注入。
 
 ### 改用自定义域名
 
@@ -62,7 +65,7 @@ Obsidian 方案对笔记库最顺手：`.md` 就是原生文件，双链、标�
 
 ### Obsidian 配置要点
 
-1. 打开 vault 时选 `system-design-notes\docs`，不要选项目根目录（`node_modules` 有十几万文件）。
+1. 打开 vault 时选 `D:\PM_LY\docs`，不要选项目根目录（`node_modules` 有十几万文件）。
 2. 安装社区插件 **Git**（作者 Vinzent03），设置自动备份间隔 10 分钟，提交信息用 `vault backup: {{date}}`。
 3. 设置 → 文件与链接：关闭「使用 Wiki 链接」，新附件位置指定为 `public`，排除文件加 `.vitepress`。
 4. 图片粘贴后把引用改成 `/文件名.png`，VitePress 才认。

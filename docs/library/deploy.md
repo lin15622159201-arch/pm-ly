@@ -27,7 +27,7 @@
 
 1. 建仓库并把本地代码推上去，分支为 `main`；
 2. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**；
-3. 站点地址为 `https://<账号>.github.io/system-design-notes/`。
+3. 站点地址为 `https://<账号>.github.io/<仓库名>/`，`base` 由工作流按仓库名自动注入。
 
 绑定自定义域名时，把工作流里的 `BASE_PATH` 改成 `/`，并在 `docs/public/` 放 `CNAME` 文件写域名。
 
