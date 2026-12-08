@@ -30,20 +30,16 @@ npm run preview    # 预览构建结果
 
 已配好 `.github/workflows/deploy.yml`，推送到 `main` 即自动构建发布。
 
-首次上线只需做一次：
+远程已配好（`origin` → `github.com/lin15622159201-arch/pm-ly`），分支为 `main`，首次上线只需推送：
 
 ```bash
 cd D:\PM_LY
-git add .
-git commit -m "init: docs site"
-git branch -M main
-git remote add origin https://github.com/<你的账号>/<仓库名>.git
 git push -u origin main
 ```
 
 然后到仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
 
-站点地址：`https://<你的账号>.github.io/<仓库名>/`
+站点地址：`https://lin15622159201-arch.github.io/pm-ly/`
 
 仓库名不用和目录名一致，`base` 由工作流按仓库名自动注入。
 

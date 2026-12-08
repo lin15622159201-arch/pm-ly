@@ -25,9 +25,9 @@
 
 ## 首次部署
 
-1. 建仓库并把本地代码推上去，分支为 `main`；
+1. 仓库已建好，远程为 `github.com/lin15622159201-arch/pm-ly`，分支 `main`，首次推送用 `git push -u origin main`；
 2. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**；
-3. 站点地址为 `https://<账号>.github.io/<仓库名>/`，`base` 由工作流按仓库名自动注入。
+3. 站点地址为 `https://lin15622159201-arch.github.io/pm-ly/`，`base` 由工作流按仓库名自动注入。
 
 绑定自定义域名时，把工作流里的 `BASE_PATH` 改成 `/`，并在 `docs/public/` 放 `CNAME` 文件写域名。
 
