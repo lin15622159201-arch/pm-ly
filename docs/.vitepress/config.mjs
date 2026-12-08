@@ -11,6 +11,8 @@ export default defineConfig({
   description: 'PM林盐的系统设计思路、架构札记与案例拆解',
   cleanUrls: true,
   lastUpdated: true,
+  // 产物放到笔记库之外，避免 Obsidian 把 dist 和缓存一起索引
+  outDir: '../dist',
 
   vite: {
     build: {

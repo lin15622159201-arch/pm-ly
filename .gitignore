@@ -1,6 +1,10 @@
 node_modules
+dist
 docs/.vitepress/cache
 docs/.vitepress/dist
+docs/.obsidian/workspace.json
+docs/.obsidian/workspace-mobile.json
+docs/.obsidian/cache
 .DS_Store
 Thumbs.db
 *.log

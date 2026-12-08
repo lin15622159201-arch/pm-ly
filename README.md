@@ -1,6 +1,6 @@
 # PM林盐 · 系统设计笔记
 
-基于 VitePress 的个人笔记站。内容在 `docs/`，构建产物在 `docs/.vitepress/dist`。
+基于 VitePress 的个人笔记站。内容在 `docs/`，构建产物在 `dist/`（在笔记库之外，避免 Obsidian 索引）。
 
 ## 目录
 
@@ -60,6 +60,13 @@ git push -u origin main
 
 Obsidian 方案对笔记库最顺手：`.md` 就是原生文件，双链、标签、大纲都能用，写完自动进仓库、自动发布，不用碰命令行。唯一要注意的是不要用 Obsidian 的附件自动重命名去改 `docs/public/` 里的图片名，会导致引用失效。
 
+### Obsidian 配置要点
+
+1. 打开 vault 时选 `system-design-notes\docs`，不要选项目根目录（`node_modules` 有十几万文件）。
+2. 安装社区插件 **Git**（作者 Vinzent03），设置自动备份间隔 10 分钟，提交信息用 `vault backup: {{date}}`。
+3. 设置 → 文件与链接：关闭「使用 Wiki 链接」，新附件位置指定为 `public`，排除文件加 `.vitepress`。
+4. 图片粘贴后把引用改成 `/文件名.png`，VitePress 才认。
+
 ## 备选托管
 
 | 方案 | 优点 | 代价 |
@@ -69,7 +76,7 @@ Obsidian 方案对笔记库最顺手：`.md` 就是原生文件，双链、标�
 | 腾讯云 COS + CDN | 国内速度最好、可备案绑域名 | 静态托管按量计费，要配 CDN 刷新 |
 | 自建（1Panel / nginx） | 完全可控，可放内网 | 要维护服务器、证书和备份 |
 
-换成 Cloudflare Pages 或 Vercel 时，构建命令填 `npm run build`，输出目录填 `docs/.vitepress/dist`，环境变量加 `BASE_PATH=/`，其余不用改。
+换成 Cloudflare Pages 或 Vercel 时，构建命令填 `npm run build`，输出目录填 `dist`，环境变量加 `BASE_PATH=/`，其余不用改。
 
 ## 注意
 
