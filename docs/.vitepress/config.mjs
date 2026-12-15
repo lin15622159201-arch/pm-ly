@@ -1,10 +1,11 @@
 import { defineConfig } from 'vitepress'
+import { withMermaid } from 'vitepress-plugin-mermaid'
 
 // 部署在子路径（如 GitHub Pages 项目站）时由 CI 注入 BASE_PATH；
 // 本地默认走根路径，项目换目录或换仓库名都不用改这里。
 const base = (process.env.BASE_PATH || '/').replace(/\/?$/, '/')
 
-export default defineConfig({
+export default withMermaid(defineConfig({
   base,
   lang: 'zh-CN',
   title: 'PM林盐',
@@ -139,4 +140,4 @@ export default defineConfig({
 
     socialLinks: []
   }
-})
+}))
