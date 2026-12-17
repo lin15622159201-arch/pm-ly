@@ -9,7 +9,7 @@ docs/
 ├── index.md                  首页
 ├── methodology/              方法论：拆解框架、笔记模板、项目管理、UML、需求分析
 ├── projects/                 项目集：行业通用模型 → 系统框架 → 单系统详解
-│   └── apparel/              服装行业样板（index → systems → systems/*）
+│   └── apparel/              服装行业样板（行业概览 index → 系统框架 systems / 指标体系 metrics → 系统详解 systems/*）
 ├── library/                  资料库：视觉规范、待验证问题、部署说明
 └── .vitepress/               站点配置与主题
 ```

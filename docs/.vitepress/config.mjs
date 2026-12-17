@@ -86,6 +86,7 @@ export default withMermaid(defineConfig({
           items: [
             { text: '行业概览', link: '/projects/apparel/' },
             { text: '系统框架', link: '/projects/apparel/systems' },
+            { text: '指标体系', link: '/projects/apparel/metrics' },
             { text: 'PLM · 产品生命周期管理', link: '/projects/apparel/plm/' },
             { text: 'SCM · 供应链管理', link: '/projects/apparel/scm/' },
             { text: 'PLM × SCM · 开发链/供应链协同框架', link: '/projects/apparel/plm-scm/' }
